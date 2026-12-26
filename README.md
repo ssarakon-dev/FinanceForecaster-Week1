@@ -76,3 +76,27 @@ Not financial advice. This project is strictly for educational and learning purp
 
 ## Internship
 Developed as part of the SkillMe Remote Data Science Internship.
+## Week 4: Model Deployment and Interactive Dashboard
+
+### Project Overview
+Developed an interactive stock analysis and forecasting dashboard using Streamlit.
+
+### Key Features
+- Interactive stock selection (AAPL, MSFT, TSLA)
+- Historical stock price visualization
+- Machine Learning model integration
+- Stock price forecasting
+- Interactive date range selection
+- Model performance metrics
+
+### Technologies Used
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- YFinance
+
+### Project Status
+Week 4 Completed.
